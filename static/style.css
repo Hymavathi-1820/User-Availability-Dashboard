@@ -1,0 +1,33 @@
+body{
+    background:#f2f2f2;
+    text-align:center;
+    font-family:Arial;
+}
+
+.card{
+    background:white;
+    width:300px;
+    margin:20px auto;
+    padding:20px;
+    border-radius:10px;
+}
+
+.available{
+    color:green;
+    font-size:20px;
+    font-weight:bold;
+}
+
+.notavailable{
+    color:red;
+    font-size:20px;
+    font-weight:bold;
+}
+
+button{
+    padding:10px;
+    background:black;
+    color:white;
+    border:none;
+    cursor:pointer;
+}
